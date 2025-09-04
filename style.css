@@ -1,0 +1,132 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    height: 500px;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+.container1{
+    width: 10px;
+    height: 30px;
+    background-color: black;
+    border-radius: 50%;
+    animation-name: container;
+    animation-duration: 1s;
+    animation-delay: 0s;
+    animation-direction: reverse;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease;
+}
+.container2{
+    width: 10px;
+    height: 30px;
+    background-color: black;
+    border-radius: 50%;
+    animation-name: container;
+    animation-duration: 1s;
+    animation-delay: 0.1s;
+    animation-direction: reverse;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease;
+}
+.container3{
+    width: 10px;
+    height: 30px;
+    background-color: black;
+    border-radius: 50%;
+    animation-name: container;
+    animation-duration: 1s;
+    animation-delay: 0.2s;
+    animation-direction: reverse;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease;
+}
+.container4{
+    width: 10px;
+    height: 30px;
+    background-color: black;
+    border-radius: 50%;
+    animation-name: container;
+    animation-duration: 1s;
+    animation-delay: 0.3s;
+    animation-direction: reverse;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease;
+}
+.container5{
+    width: 10px;
+    height: 30px;
+    background-color: black;
+    border-radius: 50%;
+    animation-name: container;
+    animation-duration: 1s;
+    animation-delay: 0.4s;
+    animation-direction: reverse;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease;
+}
+.container6{
+    width: 10px;
+    height: 30px;
+    background-color: black;
+    border-radius: 50%;
+    animation-name: container;
+    animation-duration: 1s;
+    animation-delay: 0.5s;
+    animation-direction: reverse;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease;
+}
+.container7{
+    width: 10px;
+    height: 30px;
+    background-color: black;
+    border-radius: 50%;
+    animation-name: container;
+    animation-duration: 1s;
+    animation-delay: 0.6s;
+    animation-direction: reverse;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease;
+}
+.container8{
+    width: 10px;
+    height: 30px;
+    background-color: black;
+    border-radius: 50%;
+    animation-name: container;
+    animation-duration: 1s;
+    animation-delay: 0.7s;
+    animation-direction: reverse;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease;
+}
+.container9{
+    width: 10px;
+    height: 30px;
+    background-color: black;
+    border-radius: 50%;
+    animation-name: container;
+    animation-duration: 1s;
+    animation-delay: 0.8s;
+    animation-direction: reverse;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease;
+}
+@keyframes container {
+    0%{
+        height: 30px;
+    }
+    50%{
+        height: 100px;
+    }
+    100%{
+        height: 10px;
+    }
+    
+}
